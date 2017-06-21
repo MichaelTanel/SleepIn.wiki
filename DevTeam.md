@@ -15,3 +15,8 @@
 1. Discuss architecture
 2. Make backlog
 3. Determine which stories to work on for sprint 1 (prioritize)
+
+Android API 21+/5.0+
+Use gitignore.io
+
+
